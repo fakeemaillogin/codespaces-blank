@@ -1,0 +1,19 @@
+/**
+ * Vercel configuration for edge functions
+ */
+
+module.exports = {
+  rewrites: [
+    {
+      source: '/api/:path*',
+      destination: '/vercel-functions/api/:path*',
+    },
+  ],
+  redirects: [
+    {
+      source: '/docs',
+      destination: 'https://github.com/your-repo/wiki',
+      permanent: false,
+    },
+  ],
+};
